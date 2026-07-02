@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# 训练生成的模型
+*.pkl
+*.pt
+*.pth
+*.bin
+
+# 日志与临时文件
+*.log
+.DS_Store
