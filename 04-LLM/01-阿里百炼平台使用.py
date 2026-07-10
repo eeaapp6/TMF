@@ -5,7 +5,7 @@ from openai import OpenAI
 
 # 1- 创建大模型调用客户端对象
 client = OpenAI(
-    api_key = "sk-bc4978e2a7b4499395e05bc1e81e4af1",
+    api_key = "",
     base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 )
 

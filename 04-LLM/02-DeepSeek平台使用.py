@@ -1,7 +1,7 @@
 from openai import OpenAI
 
 client = OpenAI(
-    api_key="sk-9f1b3a446289459ea6cf8ca57ccbb604",
+    api_key="",
     base_url="https://api.deepseek.com")
 
 response = client.chat.completions.create(
